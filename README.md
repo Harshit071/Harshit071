@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+Welcome+to+My+Profile!+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+Backend+Engineer+%26+ML+Developer!+🚀" />
 </div>
 
 <div align="center">
@@ -15,14 +15,27 @@
 
 ### 👨‍💻 About Me
 
-I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with strong skills in Python, machine learning, and software engineering. Experienced in building data-driven systems and forecasting models, with a focus on applying AI/ML to real-world, scalable problems.
+I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with expertise in **Backend Engineering** and **Machine Learning**. I specialize in building scalable REST APIs, microservices, and data-driven systems using Python, FastAPI, and Django. Experienced in designing robust backend architectures, implementing authentication systems, and developing ML models for real-world applications.
 
-- 🔭 I'm currently working on **Dissolved Oxygen Forecasting** research project for aquaculture water-quality data
-- 🌱 I'm currently learning **Deep Learning, NLP, and Advanced ML techniques**
-- 👯 I'm looking to collaborate on **open-source ML/AI projects and data science initiatives**
-- 💬 Ask me about **Machine Learning, Deep Learning, NLP, Python, FastAPI, or Data Science**
+- 🔭 I'm currently working on **Dissolved Oxygen Forecasting** research project and **Backend API development**
+- 🌱 I'm currently learning **Advanced Backend Architecture, System Design, Deep Learning, and NLP**
+- 👯 I'm looking to collaborate on **open-source backend projects, ML/AI applications, and full-stack initiatives**
+- 💬 Ask me about **Backend Engineering, REST APIs, FastAPI, Django, Machine Learning, Python, or System Design**
 - 📧 Reach me at: **242211008@nitdelhi.ac.in**
-- ⚡ Fun fact: I love solving complex problems and turning ideas into reality through AI/ML
+- ⚡ Fun fact: I love building scalable backend systems and solving complex problems through code
+
+---
+
+### 💻 Backend Engineering Expertise
+
+I specialize in designing and developing **robust, scalable backend systems** using modern Python frameworks:
+
+- **API Development**: Building RESTful APIs with FastAPI and Django
+- **Authentication & Security**: Implementing JWT-based authentication, authorization, and secure API endpoints
+- **Database Design**: Designing efficient database schemas with MySQL and MongoDB
+- **System Architecture**: Creating scalable backend architectures for production applications
+- **API Integration**: Developing and integrating third-party APIs
+- **Performance Optimization**: Optimizing database queries and API response times
 
 ---
 
@@ -33,15 +46,17 @@ I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with strong 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
+#### Backend Development 🚀
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=rest&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
 #### Frontend Development
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-#### Backend Development
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=rest&logoColor=white)
 
 #### Machine Learning & Deep Learning
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -60,8 +75,8 @@ I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with strong 
 
 #### Tools & Others
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
@@ -101,16 +116,17 @@ I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with strong 
 
 ### 🎯 Featured Projects
 
-#### 🍔 Food Delivery Web Application
-- **Description**: A full-stack food delivery web application with React frontend and FastAPI backend, featuring user authentication, menu browsing, cart functionality, and order management.
-- **Tech Stack**: React, FastAPI, MySQL, JWT Authentication, REST APIs
-- **Features**: 
-  - JWT-based user authentication and authorization
-  - Interactive menu browsing with categories
-  - Shopping cart functionality with real-time updates
-  - Order placement and tracking system
-  - MySQL database for data persistence
-- **Deployment**: Frontend on Vercel, Backend on Replit
+#### 🍔 Food Delivery Web Application (Backend Engineering)
+- **Description**: A scalable full-stack food delivery application with robust **FastAPI backend** architecture. Designed and implemented RESTful APIs, JWT authentication system, database schemas, and backend business logic for a production-ready application.
+- **Backend Tech Stack**: FastAPI, Python, MySQL, JWT Authentication, REST APIs, SQLAlchemy ORM
+- **Backend Features**: 
+  - **RESTful API Design**: Well-structured endpoints for user management, menu operations, cart, and orders
+  - **JWT Authentication & Authorization**: Secure token-based authentication system
+  - **Database Design**: Optimized MySQL schema with proper relationships and indexing
+  - **API Documentation**: Auto-generated OpenAPI/Swagger documentation
+  - **Error Handling**: Comprehensive error handling and validation
+  - **Business Logic**: Order processing, cart management, and user workflows
+- **Frontend**: React (Vercel) | **Backend**: FastAPI (Replit)
 - **Link**: [Live Demo](https://your-food-delivery-app-link.com) | [GitHub](https://github.com/Harshit071/food-delivery-app)
 
 #### 🔍 Fake News Detection System (ML/NLP)
