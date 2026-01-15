@@ -15,11 +15,14 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently working on **exciting projects** that push the boundaries of technology
-- 🌱 I'm currently learning **new technologies and frameworks**
-- 👯 I'm looking to collaborate on **open-source projects**
-- 💬 Ask me about **software development, best practices, or anything tech-related**
-- ⚡ Fun fact: I love solving complex problems and turning ideas into reality
+I'm **Harshit Pal**, a Computer Science postgraduate from NIT Delhi with strong skills in Python, machine learning, and software engineering. Experienced in building data-driven systems and forecasting models, with a focus on applying AI/ML to real-world, scalable problems.
+
+- 🔭 I'm currently working on **Dissolved Oxygen Forecasting** research project for aquaculture water-quality data
+- 🌱 I'm currently learning **Deep Learning, NLP, and Advanced ML techniques**
+- 👯 I'm looking to collaborate on **open-source ML/AI projects and data science initiatives**
+- 💬 Ask me about **Machine Learning, Deep Learning, NLP, Python, FastAPI, or Data Science**
+- 📧 Reach me at: **242211008@nitdelhi.ac.in**
+- ⚡ Fun fact: I love solving complex problems and turning ideas into reality through AI/ML
 
 ---
 
@@ -28,49 +31,37 @@
 #### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 #### Frontend Development
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
 
 #### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=rest&logoColor=white)
+
+#### Machine Learning & Deep Learning
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 #### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 #### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
 #### Tools & Others
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -110,32 +101,40 @@
 
 ### 🎯 Featured Projects
 
-#### 🔥 Project 1: [Project Name]
-- **Description**: Brief description of your amazing project
-- **Tech Stack**: React, Node.js, MongoDB
+#### 🍔 Food Delivery Web Application
+- **Description**: A full-stack food delivery web application with React frontend and FastAPI backend, featuring user authentication, menu browsing, cart functionality, and order management.
+- **Tech Stack**: React, FastAPI, MySQL, JWT Authentication, REST APIs
 - **Features**: 
-  - Feature 1
-  - Feature 2
-  - Feature 3
-- **Link**: [Live Demo](https://your-project-link.com) | [GitHub](https://github.com/Harshit071/project-name)
+  - JWT-based user authentication and authorization
+  - Interactive menu browsing with categories
+  - Shopping cart functionality with real-time updates
+  - Order placement and tracking system
+  - MySQL database for data persistence
+- **Deployment**: Frontend on Vercel, Backend on Replit
+- **Link**: [Live Demo](https://your-food-delivery-app-link.com) | [GitHub](https://github.com/Harshit071/food-delivery-app)
 
-#### 🚀 Project 2: [Project Name]
-- **Description**: Brief description of your amazing project
-- **Tech Stack**: Python, Django, PostgreSQL
+#### 🔍 Fake News Detection System (ML/NLP)
+- **Description**: Developed a text classification model using TF-IDF vectorization and Logistic Regression to detect fake news articles with 94% accuracy. Includes comprehensive text preprocessing, EDA, and hyperparameter tuning.
+- **Tech Stack**: Python, scikit-learn, TF-IDF, Logistic Regression, Pandas, NumPy
 - **Features**: 
-  - Feature 1
-  - Feature 2
-  - Feature 3
-- **Link**: [Live Demo](https://your-project-link.com) | [GitHub](https://github.com/Harshit071/project-name)
+  - Text preprocessing and cleaning pipeline
+  - TF-IDF vectorization for feature extraction
+  - Logistic Regression classifier (94% accuracy)
+  - Exploratory Data Analysis (EDA)
+  - Hyperparameter tuning and model evaluation
+  - Comprehensive performance metrics
+- **Link**: [GitHub](https://github.com/Harshit071/fake-news-detection)
 
-#### 💡 Project 3: [Project Name]
-- **Description**: Brief description of your amazing project
-- **Tech Stack**: Next.js, TypeScript, Tailwind CSS
+#### 🚗 Autonomous Car Navigation (AI + IoT)
+- **Description**: Designed an intelligent navigation system for autonomous vehicles using A* pathfinding algorithm, integrated with IoT sensors for real-time obstacle detection and adaptive route planning.
+- **Tech Stack**: Python, A* Algorithm, IoT Sensors, Pathfinding, AI
 - **Features**: 
-  - Feature 1
-  - Feature 2
-  - Feature 3
-- **Link**: [Live Demo](https://your-project-link.com) | [GitHub](https://github.com/Harshit071/project-name)
+  - A* pathfinding algorithm for optimal route calculation
+  - IoT sensor integration for obstacle detection
+  - Real-time adaptive route planning
+  - Dynamic obstacle avoidance
+  - Intelligent navigation system
+- **Link**: [GitHub](https://github.com/Harshit071/autonomous-car-navigation)
 
 ---
 
@@ -149,20 +148,14 @@
 ### 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/Harshit071" target="_blank">
+  <a href="https://linkedin.com/in/harshit01" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/Harshit071" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
   <a href="https://github.com/Harshit071" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:your.email@example.com" target="_blank">
+  <a href="mailto:242211008@nitdelhi.ac.in" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://your-portfolio-website.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 
