@@ -2,15 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+Backend+Engineer+%26+ML+Developer!+🚀" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshit071&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" height="165" alt="stats graph"  />
-  <img src="https://github-readme-streak-stats.demolab.com?user=Harshit071&theme=radical&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" height="165" alt="streak graph"  />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshit071&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF" height="165" alt="languages graph"  />
-</div>
-
 ---
 
 ### 👨‍💻 About Me
@@ -127,7 +118,7 @@ I specialize in designing and developing **robust, scalable backend systems** us
   - **Error Handling**: Comprehensive error handling and validation
   - **Business Logic**: Order processing, cart management, and user workflows
 - **Frontend**: React (Vercel) | **Backend**: FastAPI (Replit)
-- **Link**: [Live Demo](https://your-food-delivery-app-link.com) | [GitHub](https://github.com/Harshit071/food-delivery-app)
+- **Link**: [Live Demo](https://food-delivery-frontend-sepia.vercel.app/) | [GitHub](https://github.com/Harshit071/food-delivery-app)
 
 #### 🔍 Fake News Detection System (ML/NLP)
 - **Description**: Developed a text classification model using TF-IDF vectorization and Logistic Regression to detect fake news articles with 94% accuracy. Includes comprehensive text preprocessing, EDA, and hyperparameter tuning.
@@ -139,18 +130,7 @@ I specialize in designing and developing **robust, scalable backend systems** us
   - Exploratory Data Analysis (EDA)
   - Hyperparameter tuning and model evaluation
   - Comprehensive performance metrics
-- **Link**: [GitHub](https://github.com/Harshit071/fake-news-detection)
-
-#### 🚗 Autonomous Car Navigation (AI + IoT)
-- **Description**: Designed an intelligent navigation system for autonomous vehicles using A* pathfinding algorithm, integrated with IoT sensors for real-time obstacle detection and adaptive route planning.
-- **Tech Stack**: Python, A* Algorithm, IoT Sensors, Pathfinding, AI
-- **Features**: 
-  - A* pathfinding algorithm for optimal route calculation
-  - IoT sensor integration for obstacle detection
-  - Real-time adaptive route planning
-  - Dynamic obstacle avoidance
-  - Intelligent navigation system
-- **Link**: [GitHub](https://github.com/Harshit071/autonomous-car-navigation)
+- **Link**: [GitHub](https://github.com/Harshit071/FAKE_NEWS_DETECTOR)
 
 ---
 
